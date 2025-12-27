@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>卓宜柔的個人履歷</title>
+    <style>
+        :root { --primary-color: #2c3e50; --accent-color: #34495e; }
+        body { font-family: 'Segoe UI', 'Microsoft JhengHei', sans-serif; line-height: 1.6; margin: 0; padding: 0; background-color: #f8f9fa; color: #333; }
+        .container { max-width: 850px; margin: 40px auto; background: #fff; padding: 40px; border-top: 8px solid var(--primary-color); box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        
+        /* 照片與標題排版 */
+        header { display: flex; align-items: center; justify-content: center; gap: 30px; flex-wrap: wrap; margin-bottom: 30px; text-align: left; }
+        .profile-pic { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; border: 4px solid var(--primary-color); background-color: #eee; }
+        .header-text h1 { margin: 0; color: var(--primary-color); letter-spacing: 2px; }
+        
+        .sub-title { color: #666; font-size: 1.1em; margin-top: 5px; }
+        h2 { border-left: 5px solid var(--primary-color); padding-left: 15px; color: var(--primary-color); margin-top: 30px; border-bottom: 1px solid #eee; padding-bottom: 5px; }
+        .content-item { margin-bottom: 20px; }
+        .date { float: right; color: #888; font-size: 0.9em; }
+        .skills span { display: inline-block; background: #ebf2f9; color: #2c3e50; padding: 5px 15px; border-radius: 20px; font-size: 0.9em; margin: 5px; font-weight: bold; }
+        ul { padding-left: 20px; }
+        @media (max-width: 600px) { .date { float: none; display: block; margin-bottom: 5px; } header { text-align: center; } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <img src="my-photo.jpg" alt="卓宜柔的照片" class="profile-pic">
+        
+        <div class="header-text">
+            <h1>卓宜柔 (Cho, Yi-Rou)</h1>
+            <p class="sub-title">亞洲大學 財經法律學系 | 法律實務與醫療服務經驗</p>
+            <p> 📍 所在地: 台中市, 台灣</p>
+        </div>
+    </header>
+
+    <h2>關於我</h2>
+    <p>目前就讀於亞洲大學財經法律系三年級。我具備嚴謹的法律邏輯思維，並在牙醫診所擔任助理的過程中，培養了極高的細心度與危機處理能力。我擅長在繁雜的資訊中理出條理，並致力於將法律專業知識應用於社會服務與實務工作中。</p>
+
+    <h2>教育背景</h2>
+    <div class="content-item">
+        <span class="date">2022 - 2026</span>
+        <strong>亞洲大學 - 財經法律學系</strong>
+        <ul>
+            <li>專注領域：民商法、財經法規、法律文件撰擬</li>
+            <li>在學表現：具備基礎法學研究能力，並積極參與跨領域資訊應用課程</li>
+        </ul>
+    </div>
+
+    <h2>工作經歷</h2>
+    <div class="content-item">
+        <span class="date">2024 - 2025</span>
+        <strong>牙醫診所 - 醫療助理</strong>
+        <ul>
+            <li>協助醫師進行診療準備與輔助，具備高度抗壓性與專注力。</li>
+            <li>負責診所患者接待與病歷管理，維持醫病關係溝通。</li>
+            <li>嚴格執行器械消毒與庫存管理，確保醫療環境符合規範。</li>
+        </ul>
+    </div>
+
+    <h2>專業技能</h2>
+    <div class="skills">
+        <span>法律條文檢索</span> <span>法律文書撰寫</span> <span>醫療診所行政</span> <span>溝通與協調</span> <span>Git 版本控制</span> <span>HTML/CSS 網頁基礎</span>
+    </div>
+</div>
+
+</body>
+</html>
